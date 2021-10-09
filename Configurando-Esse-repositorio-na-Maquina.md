@@ -1,4 +1,4 @@
-# Pré-Requisitos
+### Pré-Requisitos
 
 Antes de iniciar o dono do repositorio precisa adicionar o novo integrante no repositorio e o novo integrante clicar no link que será enviado por email a ele.
 
@@ -9,7 +9,7 @@ git config --global credential.helper manager
 Instale o gitHub na maquina, caso você não tenha instalado: 
 https://git-scm.com/downloads
 
-# Clonando repositorio remoto
+### Clonando repositorio remoto
 
 Após isso selecione um locar onde você deseja manter a pasta do repositorio, por exemplo: 
 C:\Users\Vinicius\go
@@ -20,7 +20,7 @@ Clique com o botão direito em um local em branco e depois em Git Bash Here, par
 O comando para clonar esse repositorio é:
 git clone https://github.com/viniciusR1993/PI-cobranca.git
 
-# Configurando o repositorio Local
+### Configurando o repositorio Local
 
 Configure seu email e nome com os comandos:
 git config --global user.email "you@example.com"
@@ -35,7 +35,7 @@ git branch -M main
 Adicione o repositorio:
 git remote add origin https://github.com/viniciusR1993/PI-cobranca.git
 
-# Subindo alterações para o repositorio remoto
+### Subindo alterações para o repositorio remoto
 
 Adicione os arquivos a ser seguido:
 git add .
@@ -46,10 +46,10 @@ git commit -m "first commit"
 Suba as alterações para o repositorio remoto:
 git push -u origin main
 
-# Atualizando o repositorio local
+### Atualizando o repositorio local
 
 Caso você deseje carregar as alterações no seu repositorio local use o comando:
 git pull
 
-# Comparando repositorio remoto e local
+### Comparando repositorio remoto e local
 git status
